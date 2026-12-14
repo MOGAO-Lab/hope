@@ -9,16 +9,16 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/hope/";
     },
-  },{id: "nav-data-resources",
-          title: "Data Resources",
-          description: "A collection of datasets for the HOPE project",
+  },{id: "nav-research",
+          title: "Research",
+          description: "Research directions and projects at the intersection of artificial intelligence and healthcare.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/hope/data/";
+            window.location.href = "/hope/research/";
           },
         },{id: "nav-our-team",
           title: "Our Team",
-          description: "The talented team making HOPE a reality.",
+          description: "An interdisciplinary research team advancing artificial intelligence for healthcare and clinical decision support.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/hope/people/";
@@ -375,16 +375,11 @@ ninja.data = [{
           window.location.href = "/hope/blog/2015/formatting-and-links/";
         
       },
-    },{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
+    },{id: "news-hope-healthcare-optimization-and-predictive-exploration-is-officially-launched-at-mogao-lab-grand-valley-state-university-this-research-initiative-focuses-on-advancing-artificial-intelligence-for-healthcare-clinical-data-analysis-and-clinical-decision-support-through-interdisciplinary-research-and-collaboration",
+          title: 'HOPE (Healthcare Optimization and Predictive Exploration) is officially launched at MOGAO Lab, Grand...',
           description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/hope/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
+          section: "News",},{id: "news-our-hope-geriatric-project-has-been-awarded-a-17-500-research-seed-grant-through-the-college-of-computing-and-kirkhof-college-of-nursing-coc-kcon-research-seed-grant-program-at-grand-valley-state-university-led-by-dr-yong-zhuang-pi-and-dr-kimberly-oosterhouse-co-pi-this-interdisciplinary-project-aims-to-advance-ai-for-geriatric-healthcare-and-clinical-decision-support",
+          title: 'Our HOPE-Geriatric project has been awarded a $17,500 research seed grant through the...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
