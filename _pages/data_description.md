@@ -74,12 +74,10 @@ It is the latest iteration of the MIMIC database, featuring updated data from th
 - [GitHub Code Resource](https://github.com/MIT-LCP/mimic-code)
 - [Creation Process](https://www.nature.com/articles/s41597-022-01899-x/figures/1)
 
-
 ### Important Links
 
 - [Mimic-iv Tables Overview](https://slideslive.com/embed/presentation/38931965) by Alistair Johnson
-- [Reporduction of a study in MIMIC-IV](https://slideslive.com/embed/presentation/38932058) by Alistair Johnson
-        - ([Code](https://github.com/alistairewj/mimic-iv-aline-study))
+- [Reporduction of a study in MIMIC-IV](https://slideslive.com/embed/presentation/38932058) by Alistair Johnson - ([Code](https://github.com/alistairewj/mimic-iv-aline-study))
 - [Notebook](https://github.com/MIT-LCP/mimic-code/blob/main/mimic-iv/notebooks/tableone.ipynb): Shows how to use the data in MIMIC-IV
 
 ---
@@ -91,7 +89,7 @@ It is the latest iteration of the MIMIC database, featuring updated data from th
 - [MedDialog](https://aclanthology.org/2020.emnlp-main.743.pdf): Large-scale Medical Dialogue Datasets
   - Contains Chinese dataset with 3.4 million conversations and English Dataset with 0.26 million conversations between patients and doctors
   - Could be useful in medical dialogue systems
-- [Development and validation of a machine-learning model for predicting the risk of death in sepsis patients with acute kidney injury](https://www.cell.com/heliyon/fulltext/S2405-8440(24)06016-X)
+- [Development and validation of a machine-learning model for predicting the risk of death in sepsis patients with acute kidney injury](<https://www.cell.com/heliyon/fulltext/S2405-8440(24)06016-X>)
   - Explictly uses MIMIC-III and MIMIC-IV datasets
 - [Irregular Time Series Papers]({{ site.baseurl }}/irregular-time-series-papers)
 

@@ -2,39 +2,43 @@
 layout: about
 title: Home
 permalink: /
-subtitle: Healthcare Optimization and Predictive Exploration
+subtitle:
 
-news: false # includes a list of news items
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: false # includes social icons at the bottom of the page
+news: true
+selected_papers: false
+social: false
 ---
 
-**Welcome to HOPE**
+## Welcome to HOPE
 
-**HOPE** (**H**ealthcare **O**ptimization and **P**redictive **E**xploration) is a cutting-edge project that leverages advanced analytics and machine learning to address challenges in healthcare data, particularly electronic health records (EHR). By integrating predictive modeling, optimization strategies, and visualization techniques, HOPE aims to improve decision-making, enhance patient outcomes, and uncover valuable insights from complex healthcare datasets.
+**HOPE** (**H**ealthcare **O**ptimization and **P**redictive **E**xploration) is a research initiative at MOGAO Lab, Grand Valley State University, dedicated to advancing artificial intelligence for healthcare and clinical decision support.
 
-**About the Project**
+Our mission is to bridge artificial intelligence and healthcare by developing computational methods that address real-world clinical challenges. We aim to advance the scientific foundations of healthcare AI while contributing to more effective, personalized, and equitable patient care.
 
-Healthcare data, especially EHR, is often fragmented, inconsistent, and complex. The HOPE project seeks to optimize and explore these datasets through the following key objectives:
+## Research Vision
 
-- **Predictive Modeling**: Employing machine learning and deep learning techniques to predict patient outcomes and identify risks.
-- **Data Integration**: Addressing inconsistencies in EHR data by integrating multi-source data for a holistic view of patient health.
-- **Optimization**: Designing algorithms to improve healthcare workflows and resource allocation.
-- **Explainability**: Ensuring that AI-driven decisions are interpretable and actionable for healthcare providers.
+Modern healthcare systems generate large amounts of data, yet transforming these data into reliable and clinically meaningful knowledge remains a fundamental challenge.
 
-**Key Features**
+At HOPE, we envision a future in which artificial intelligence helps healthcare professionals better understand patient health, anticipate clinical risks, and make informed decisions.
 
-- **Enhanced Patient Care**: Supporting clinicians in making data-driven decisions by identifying high-risk patients and recommending interventions.
-- **Interoperability**: Creating frameworks for seamless integration of disparate healthcare data sources.
-- **Explainable AI**: Promoting trust in AI systems by providing clear and interpretable insights.
-- **Scalable Solutions**: Designing methods that are scalable across diverse healthcare systems and regions.
+We believe that the value of AI in healthcare should be measured not only by predictive accuracy, but also by its reliability, interpretability, clinical relevance, and potential to support patient care.
 
-**Applications**
+## Our Research Philosophy
 
-The HOPE project has the potential to impact a wide range of healthcare domains, including:
+Our research is guided by three core principles:
 
-- Early detection of chronic diseases such as diabetes, hypertension, and cardiovascular conditions.
-- Personalized treatment plans based on predictive models and patient-specific data.
-- Streamlined hospital operations by optimizing resource allocation and workflow efficiency.
-- Identifying and addressing healthcare disparities through data-driven analysis.
+- **Clinically Driven:** Starting with meaningful healthcare problems rather than predefined AI solutions.
 
+- **Methodologically Rigorous:** Developing computational methods that advance the foundations of artificial intelligence and machine learning.
+
+- **Human-Centered and Responsible:** Designing AI methods with consideration for patient needs, clinical workflows, reliability, fairness, and ethical responsibility.
+
+Explore our [Research]({{ '/research/' | relative_url }}) to learn more about our research directions and ongoing projects.
+
+## Interdisciplinary Collaboration
+
+HOPE brings together expertise from computer science, artificial intelligence, nursing, and healthcare informatics. We believe that meaningful advances in healthcare AI require close collaboration between computational researchers and healthcare professionals.
+
+We welcome opportunities to collaborate with researchers, healthcare professionals, and institutions interested in addressing real-world healthcare challenges through artificial intelligence.
+
+Meet our interdisciplinary [Research Team]({{ '/people/' | relative_url }}).

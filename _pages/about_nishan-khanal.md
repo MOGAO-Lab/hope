@@ -1,7 +1,5 @@
-<h4><b>Nishan Khanal</b></h4>  
-Graduate Student, Data Science and Analytics  
-College of Computing, Grand Valley State University  
+Nishan's research interests include data science, machine learning, and predictive analytics. He is interested in developing data-driven methods to address real-world problems across different application domains.
 
-Nishan is passionate about using data science and machine learning to solve real-world problems in diverse domains. With a curious mindset, he is dedicated to exploring challenges in various fields and leveraging data-driven solutions.
+**Research Interests:** Machine Learning, Data Mining, and Predictive Analytics.
 
-**Email:** khanalni@mail.gvsu.edu
+**Email:** [khanalni@mail.gvsu.edu](mailto:khanalni@mail.gvsu.edu)

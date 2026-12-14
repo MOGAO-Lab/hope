@@ -383,6 +383,21 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+/* Navigation bar logo */
+
+.navbar-logo {
+  display: block;
+  height: 34px;
+  width: auto;
+  max-width: 160px;
+  object-fit: contain;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+
 #light-toggle,
 #search-toggle {
   padding: 0;
@@ -1341,4 +1356,20 @@ ninja-keys::part(ninja-input-wrapper) {
 ::highlight(search) {
   background-color: var(--global-theme-color);
   color: var(--global-text-color);
+}
+
+/* Homepage logo */
+
+.site-title-logo {
+  display: block;
+  width: 420px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 575px) {
+  .site-title-logo {
+    width: 300px;
+  }
 }
