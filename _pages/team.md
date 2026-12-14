@@ -23,7 +23,7 @@ profile_groups:
         role: Co-Principal Investigator
         affiliation: Kirkhof College of Nursing
         institution: Grand Valley State University
-        image: profiles/placeholder.png #profiles/kimberly-oosterhouse.jpg
+        image: profiles/kim-oosterhouse.jpg #profiles/kimberly-oosterhouse.jpg
         image_circular: false
         content: about_kimberly-oosterhouse.md
 
