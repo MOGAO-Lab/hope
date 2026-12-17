@@ -54,4 +54,16 @@ profile_groups:
         image: profiles/nurudeen-showole.jpg
         image_circular: false
         content: about_nurudeen-showole.md
+
+  - title: Alumni
+    columns: 3
+
+    profiles:
+      - name: Munmi Thakuria
+        role: Graduate Student Researcher
+        program: Applied Computer Science
+        affiliation: College of Computing, GVSU
+        image: profiles/munmi-thakuria.jpeg
+        image_circular: false
+        content: about_munmi-thakuria.md
 ---

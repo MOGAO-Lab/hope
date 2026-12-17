@@ -66,3 +66,13 @@ The project brings together expertise in artificial intelligence, machine learni
 **Funding:** College of Computing and Kirkhof College of Nursing (CoC–KCON) Research Seed Grant Program, Grand Valley State University.
 
 **Research Areas:** Healthcare AI, Geriatric Healthcare, Clinical Predictive Modeling, and Clinical Decision Support.
+
+---
+
+### Completed Projects
+
+#### VisionX: Deep Learning for Diabetic Retinopathy
+
+VisionX investigated the application of deep learning to retinal image analysis and diabetic retinopathy detection. The project explored computational approaches to identifying diabetic retinopathy from medical images.
+
+**Research Areas:** Healthcare AI, Medical Image Analysis, Deep Learning, and Computer Vision.
