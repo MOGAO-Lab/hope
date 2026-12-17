@@ -375,7 +375,7 @@ ninja.data = [{
           window.location.href = "/hope/blog/2015/formatting-and-links/";
         
       },
-    },{id: "news-hope-healthcare-optimization-and-predictive-exploration-is-officially-launched-at-mogao-lab-grand-valley-state-university-this-research-initiative-focuses-on-advancing-artificial-intelligence-for-healthcare-clinical-data-analysis-and-clinical-decision-support-through-interdisciplinary-research-and-collaboration",
+    },{id: "news-hope-healthcare-optimization-and-predictive-exploration-is-officially-launched-at-mogao-lab-grand-valley-state-university-our-project-building-predictive-models-for-electronic-health-records-has-been-awarded-funding-through-the-college-of-computing-coc-research-seed-grant-program-this-funding-supports-our-initial-research-in-healthcare-ai-clinical-predictive-modeling-and-clinical-decision-support",
           title: 'HOPE (Healthcare Optimization and Predictive Exploration) is officially launched at MOGAO Lab, Grand...',
           description: "",
           section: "News",},{id: "news-our-hope-geriatric-project-has-been-awarded-a-17-500-research-seed-grant-through-the-college-of-computing-and-kirkhof-college-of-nursing-coc-kcon-research-seed-grant-program-at-grand-valley-state-university-led-by-dr-yong-zhuang-pi-and-dr-kimberly-oosterhouse-co-pi-this-interdisciplinary-project-aims-to-advance-ai-for-geriatric-healthcare-and-clinical-decision-support",
