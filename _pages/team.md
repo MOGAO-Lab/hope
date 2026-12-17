@@ -4,7 +4,7 @@ permalink: /people/
 title: Our Team
 description: An interdisciplinary research team advancing artificial intelligence for healthcare and clinical decision support.
 nav: true
-nav_order: 7
+nav_order: 4
 
 profile_groups:
   - title: Faculty Investigators

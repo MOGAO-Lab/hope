@@ -5,7 +5,7 @@ permalink: /
 subtitle:
 
 news: true
-selected_papers: false
+selected_papers: true
 social: false
 ---
 
